@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30",
-  "range": "Nov 30 – Dec 20, 2026",
+  "updated": "2026-12-03",
+  "range": "Dec 3 – Dec 24, 2026",
   "events": [
     {
       "id": "2026-11-20-gallery-of-gifts-library-arts-center",
-      "d": "2026-11-30",
+      "d": "2026-12-03",
       "t": "Gallery hours, through Dec 23",
       "title": "Gallery of Gifts Holiday Artisan Market",
       "town": "Newport",
@@ -19,7 +19,7 @@
     },
     {
       "id": "2026-11-27-laca-christmas-show-and-sale",
-      "d": "2026-11-30",
+      "d": "2026-12-03",
       "t": "Daily, through Dec 24",
       "title": "LACA 54th Annual Christmas Show & Sale",
       "town": "West Lebanon",
@@ -30,37 +30,6 @@
       "angle": "Lebanon Art & Crafts Association's long-running holiday shop staffed by member artisans; meet the makers, handmade gift b-roll. Free to browse.",
       "src": "GreaterUpperValley.com / NHPR community calendar",
       "url": "https://www.greateruppervalley.com/2026/11/25/592494/holiday-markets-in-near-the-upper-valley",
-      "verify": 1
-    },
-    {
-      "id": "2026-12-01-charlestown-primary-winter-concert",
-      "d": "2026-12-01",
-      "t": "5:30 PM",
-      "title": "Charlestown Primary School Winter Concert",
-      "town": "Charlestown",
-      "mi": 10,
-      "venue": "North Charlestown Community School",
-      "free": 1,
-      "cat": "Kids & family",
-      "angle": "Young students sing holiday and winter songs for families; classic kids-on-stage community story. Confirm the public is welcome.",
-      "src": "Claremont Patch calendar",
-      "url": "https://patch.com/new-hampshire/claremont-nh",
-      "verify": 1
-    },
-    {
-      "id": "2026-12-01-greater-claremont-chamber-holiday-celebration",
-      "d": "2026-12-01",
-      "t": "5:30 PM",
-      "title": "Greater Claremont Chamber Annual Holiday Celebration",
-      "town": "Claremont",
-      "mi": 0,
-      "venue": "Claremont (hosted by Claremont Savings Bank)",
-      "free": 0,
-      "cost": "Check with Chamber (may be members/RSVP)",
-      "cat": "Business / jobs",
-      "angle": "Local business community gathers for the holiday season; quick interviews on downtown holiday shopping and the year for Claremont businesses.",
-      "src": "Greater Claremont Chamber (Locable)",
-      "url": "https://www.locable.com/connections/92724-greater-claremont-chamber-of-commerce/events/",
       "verify": 1
     },
     {
@@ -108,33 +77,18 @@
       "pick": 1
     },
     {
-      "id": "2026-12-05-tis-the-season-winter-celebration",
+      "id": "2026-12-05-brownsville-tree-lighting",
       "d": "2026-12-05",
-      "t": "3:00–5:30 PM",
-      "title": "'Tis the Season Winter Celebration",
-      "town": "Lebanon",
-      "mi": 20,
-      "venue": "Colburn Park",
+      "t": "4:00 PM",
+      "title": "Brownsville Tree Lighting",
+      "town": "West Windsor VT",
+      "mi": 14,
+      "venue": "Route 44 & Brownsville-Hartland Rd., Brownsville",
       "free": 1,
-      "cat": "Kids & family",
-      "angle": "Afternoon holiday festival ending with a countdown and tree lighting at 5:15 PM. Great lights-on moment.",
-      "src": "City of Lebanon",
-      "url": "https://lebanonnh.gov/1559/Tis-the-Season",
-      "pick": 1
-    },
-    {
-      "id": "2026-12-05-enfield-shaker-museum-holiday-gift-fair",
-      "d": "2026-12-05",
-      "t": "10:00 AM–4:00 PM (also Dec 6, 12–4 PM)",
-      "title": "Holiday Gift Fair at Enfield Shaker Museum",
-      "town": "Enfield",
-      "mi": 25,
-      "venue": "Great Stone Dwelling, 447 NH Route 4A",
-      "free": 1,
-      "cat": "Market",
-      "angle": "Local artisans sell handmade gifts inside the historic Great Stone Dwelling, with a pop-up café. Striking Shaker setting. Admission was free in past years; confirm for 2026.",
-      "src": "Enfield Shaker Museum",
-      "url": "https://shakermuseum.org/event/holiday-gift-fair-3/2026-12-05/",
+      "cat": "Community",
+      "angle": "Small-village tree lighting at dusk; neighbors, cocoa and the lights-on moment. Short, charming holiday piece.",
+      "src": "Vermont Public holiday roundup 2026",
+      "url": "https://vermontpublic.org/local-news/2026-11-23/holiday-parades-tree-lightings-across-vermont-2026",
       "verify": 1
     },
     {
@@ -151,6 +105,21 @@
       "angle": "MakerSpace members sell handmade gifts and open the shop to the public, with a donation drive for Baby Steps Family Assistance (travel-size toiletries, new socks & underwear). Great maker b-roll right in Claremont.",
       "src": "NHPR community calendar / Greater Claremont Chamber calendar",
       "url": "https://claremontmakerspace.org/?p=4765"
+    },
+    {
+      "id": "2026-12-05-enfield-shaker-museum-holiday-gift-fair",
+      "d": "2026-12-05",
+      "t": "10:00 AM–4:00 PM (also Dec 6, 12–4 PM)",
+      "title": "Holiday Gift Fair at Enfield Shaker Museum",
+      "town": "Enfield",
+      "mi": 25,
+      "venue": "Great Stone Dwelling, 447 NH Route 4A",
+      "free": 1,
+      "cat": "Market",
+      "angle": "Local artisans sell handmade gifts inside the historic Great Stone Dwelling, with a pop-up café. Striking Shaker setting. Admission was free in past years; confirm for 2026.",
+      "src": "Enfield Shaker Museum",
+      "url": "https://shakermuseum.org/event/holiday-gift-fair-3/2026-12-05/",
+      "verify": 1
     },
     {
       "id": "2026-12-05-how-the-grinch-stole-christmas-safe-haven-ballet",
@@ -181,6 +150,36 @@
       "angle": "Student Shakespeare on the opera house stage; rehearsal b-roll and cast interviews.",
       "src": "Newport Opera House",
       "url": "https://newportoperahouse.com/"
+    },
+    {
+      "id": "2026-12-05-tis-the-season-winter-celebration",
+      "d": "2026-12-05",
+      "t": "3:00–5:30 PM",
+      "title": "'Tis the Season Winter Celebration",
+      "town": "Lebanon",
+      "mi": 20,
+      "venue": "Colburn Park",
+      "free": 1,
+      "cat": "Kids & family",
+      "angle": "Afternoon holiday festival ending with a countdown and tree lighting at 5:15 PM. Great lights-on moment.",
+      "src": "City of Lebanon",
+      "url": "https://lebanonnh.gov/1559/Tis-the-Season",
+      "pick": 1
+    },
+    {
+      "id": "2026-12-05-uvmc-holiday-open-house",
+      "d": "2026-12-05",
+      "t": "Daytime (see uvmusic.org/holidays)",
+      "title": "Upper Valley Music Center Holiday Open House & Caroling",
+      "town": "Lebanon",
+      "mi": 20,
+      "venue": "Upper Valley Music Center, 8 South Park St.",
+      "free": 1,
+      "cat": "Arts",
+      "angle": "Caroling, student recitals, jam sessions and an open house the same day as Lebanon's 'Tis the Season in Colburn Park next door; easy double shoot. Confirm events are free.",
+      "src": "GreaterUpperValley.com / UVBA calendar",
+      "url": "https://uvmusic.org/holidays",
+      "verify": 1
     },
     {
       "id": "2026-12-10-a-little-lunch-music-holiday-concert",
@@ -244,22 +243,6 @@
       "verify": 1
     },
     {
-      "id": "2026-12-12-twas-just-before-christmas",
-      "d": "2026-12-12",
-      "t": "4:00–7:00 PM",
-      "title": "'Twas Just Before Christmas",
-      "town": "Newport",
-      "mi": 9,
-      "venue": "Downtown Newport & Newport Opera House",
-      "free": 1,
-      "cat": "Community",
-      "angle": "Kids fill a passport with stamps from Main Street businesses and 'pay' with it for a photo with Santa in the Opera House. Very visual downtown story. Newport Area Chamber festival; the 2025 edition was Sat Dec 13, 4–7 PM, so the 2026 date is inferred. Confirm with the Chamber.",
-      "src": "Newport Area Chamber of Commerce",
-      "url": "https://newportareachamberofcommerce.wildapricot.org/Twas-the-Night-Before-Christmas",
-      "verify": 1,
-      "pick": 1
-    },
-    {
       "id": "2026-12-12-dance-factory-nutcracker",
       "d": "2026-12-12",
       "t": "7:00 PM",
@@ -276,6 +259,22 @@
       "verify": 1
     },
     {
+      "id": "2026-12-12-twas-just-before-christmas",
+      "d": "2026-12-12",
+      "t": "4:00–7:00 PM",
+      "title": "'Twas Just Before Christmas",
+      "town": "Newport",
+      "mi": 9,
+      "venue": "Downtown Newport & Newport Opera House",
+      "free": 1,
+      "cat": "Community",
+      "angle": "Kids fill a passport with stamps from Main Street businesses and 'pay' with it for a photo with Santa in the Opera House. Very visual downtown story. Newport Area Chamber festival; the 2025 edition was Sat Dec 13, 4–7 PM, so the 2026 date is inferred. Confirm with the Chamber.",
+      "src": "Newport Area Chamber of Commerce",
+      "url": "https://newportareachamberofcommerce.wildapricot.org/Twas-the-Night-Before-Christmas",
+      "verify": 1,
+      "pick": 1
+    },
+    {
       "id": "2026-12-12-wassail-weekend-horse-parade",
       "d": "2026-12-12",
       "t": "2:00 PM parade; evening luminaries & yule log",
@@ -285,7 +284,7 @@
       "venue": "Woodstock Village & Village Green",
       "free": 1,
       "cat": "Community",
-      "angle": "42nd Wassail Weekend: costumed riders and carriages parade through the village, then luminaries, memory-tree lighting and yule-log bonfire. Big visual holiday story; free to watch (confirm).",
+      "angle": "42nd Wassail Weekend: costumed riders and carriages parade through the village, then luminaries, memory-tree lighting and yule-log bonfire. Big visual holiday story; free to watch (confirm). Note: Vermont Public's 2026 roundup lists the horse parade on Sat Dec 5 at 2 PM, while Wassail Weekend markets run Dec 11–13; confirm the parade date with the Chamber.",
       "src": "Woodstock Area Chamber",
       "url": "https://www.woodstockvt.com/woodstock-wassail-weekend/",
       "verify": 1
