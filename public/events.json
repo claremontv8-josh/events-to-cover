@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07",
-  "range": "Dec 7 – Dec 28, 2026",
+  "updated": "2026-12-10",
+  "range": "Dec 10 – Dec 31, 2026",
   "events": [
     {
       "id": "2026-11-20-gallery-of-gifts-library-arts-center",
-      "d": "2026-12-07",
+      "d": "2026-12-10",
       "t": "Gallery hours, through Dec 23",
       "title": "Gallery of Gifts Holiday Artisan Market",
       "town": "Newport",
@@ -19,7 +19,7 @@
     },
     {
       "id": "2026-12-04-hanover-gingerbread-festival",
-      "d": "2026-12-07",
+      "d": "2026-12-10",
       "t": "Through Dec 20, business hours",
       "title": "Hanover Gingerbread Festival",
       "town": "Hanover",
@@ -34,7 +34,7 @@
     },
     {
       "id": "2026-11-27-laca-christmas-show-and-sale",
-      "d": "2026-12-07",
+      "d": "2026-12-10",
       "t": "Daily, through Dec 24",
       "title": "LACA 54th Annual Christmas Show & Sale",
       "town": "West Lebanon",
@@ -124,6 +124,21 @@
       "verify": 1
     },
     {
+      "id": "2026-12-11-winter-masquerade-ball-howe-library",
+      "d": "2026-12-11",
+      "t": "7:00 PM",
+      "title": "Winter Masquerade Ball",
+      "town": "Hanover",
+      "mi": 22,
+      "venue": "Howe Library, 13 South St.",
+      "free": 1,
+      "cat": "Community",
+      "angle": "Regency-themed winter masquerade in the library; costumes, masks and dancing make for colorful b-roll. Listed free; confirm on the Howe calendar.",
+      "src": "Side x Side Upper Valley events listing",
+      "url": "https://thehowe.libcal.com/",
+      "verify": 1
+    },
+    {
       "id": "2026-12-12-twas-just-before-christmas",
       "d": "2026-12-12",
       "t": "4:00–7:00 PM",
@@ -133,10 +148,9 @@
       "venue": "Downtown Newport & Newport Opera House",
       "free": 1,
       "cat": "Community",
-      "angle": "Kids fill a passport with stamps from Main Street businesses and 'pay' with it for a photo with Santa in the Opera House. Very visual downtown story. Newport Area Chamber festival; the 2025 edition was Sat Dec 13, 4–7 PM, so the 2026 date is inferred. Confirm with the Chamber.",
-      "src": "Newport Area Chamber of Commerce",
+      "angle": "Newport Area Chamber holiday festival: kids collect passport stamps from Main Street businesses, then a free photo with Santa in the Opera House, plus face painting, bonfire with marshmallows, horse-and-wagon rides, crafts and letters to Santa. Very visual downtown story.",
+      "src": "Newport Area Chamber of Commerce / Vermont Journal",
       "url": "https://newportareachamberofcommerce.wildapricot.org/Twas-the-Night-Before-Christmas",
-      "verify": 1,
       "pick": 1
     },
     {
@@ -199,8 +213,37 @@
       "angle": "42nd Wassail Weekend: costumed riders and carriages parade through the village, then luminaries, memory-tree lighting and yule-log bonfire. Big visual holiday story; free to watch (confirm). Note: Vermont Public's 2026 roundup lists the horse parade on Sat Dec 5 at 2 PM, while Wassail Weekend markets run Dec 11–13; confirm the parade date with the Chamber.",
       "src": "Woodstock Area Chamber",
       "url": "https://www.woodstockvt.com/woodstock-wassail-weekend/",
-      "verify": 1,
+      "verify": 1
+    },
+    {
+      "id": "2026-12-12-precarity-documentary-premiere",
+      "d": "2026-12-12",
+      "t": "2:00 PM reception; 3:00 PM screening + Q&A",
+      "title": "Precarity: Upper Valley Housing Documentary Premiere",
+      "town": "Hanover",
+      "mi": 22,
+      "venue": "Loew Auditorium, Black Family Visual Arts Center, Dartmouth",
+      "free": 1,
+      "cat": "Community",
+      "angle": "Premiere of Junction Arts & Media’s documentary on Upper Valley housing insecurity, with tenant-union and Vital Communities tables and a Q&A. Strong local-issue story with ready interviewees (filmmaker Jordyn Lich, Julia Rabig, Ellen Hender).",
+      "src": "Valley News",
+      "url": "https://vnews.com/?p=310473",
       "pick": 1
+    },
+    {
+      "id": "2026-12-12-family-place-gingerbread-festival",
+      "d": "2026-12-12",
+      "t": "9:00 AM",
+      "title": "Gingerbread Festival for Children & Families",
+      "town": "Norwich VT",
+      "mi": 22,
+      "venue": "The Family Place",
+      "free": 1,
+      "cat": "Kids & family",
+      "angle": "Kids decorate and admire gingerbread houses at The Family Place; free to attend, with an optional $5 online raffle for houses. Cute, hands-on family piece.",
+      "src": "GreaterUpperValley.com / UVBA calendar",
+      "url": "https://www.greateruppervalley.com/calendar",
+      "verify": 1
     },
     {
       "id": "2026-12-13-holiday-handbells-upper-valley-ringers",
@@ -215,6 +258,21 @@
       "angle": "Free handbell concert in a historic Shaker setting; close-ups of ringers and the bells make great b-roll.",
       "src": "Regional holiday listings",
       "url": "https://shakermuseum.org/",
+      "verify": 1
+    },
+    {
+      "id": "2026-12-13-christmas-choral-presentation-charlestown",
+      "d": "2026-12-13",
+      "t": "4:30 PM",
+      "title": "Christmas Choral Presentation",
+      "town": "Charlestown",
+      "mi": 10,
+      "venue": "252 Main St.",
+      "free": 1,
+      "cat": "Arts",
+      "angle": "Hometown Christmas choral concert on Charlestown’s Main Street; short, close-to-home holiday music piece. Aggregator listing; confirm host and that it is free.",
+      "src": "allevents.in listing",
+      "url": "https://allevents.in/charlestown-nh/all",
       "verify": 1
     },
     {
@@ -277,6 +335,38 @@
       "src": "Hanover Conservancy",
       "url": "https://www.hanoverconservancy.org/event/winter-solstice-sunset-celebration-at-balch-hill-2/",
       "verify": 1
+    },
+    {
+      "id": "2026-12-21-skate-with-santa-campion-rink",
+      "d": "2026-12-21",
+      "t": "Afternoon (check times)",
+      "title": "Skate with Santa",
+      "town": "West Lebanon",
+      "mi": 18,
+      "venue": "James W. Campion III Ice Skating Rink",
+      "free": 1,
+      "cat": "Kids & family",
+      "angle": "Santa on skates with local families; lively rink b-roll and kid reactions. Listed free (skate rentals available); confirm date and times with the rink.",
+      "src": "GreaterUpperValley.com / UVBA calendar",
+      "url": "https://www.greateruppervalley.com/calendar",
+      "verify": 1
+    },
+    {
+      "id": "2026-12-31-claremont-first-night",
+      "d": "2026-12-31",
+      "t": "6:00–10:00 PM (times vary by activity)",
+      "title": "Claremont’s First Night",
+      "town": "Claremont",
+      "mi": 0,
+      "venue": "Various locations around Claremont",
+      "free": 0,
+      "cost": "$1 button covers city-sponsored activities",
+      "cat": "Community",
+      "angle": "Claremont’s family New Year’s Eve tradition from Parks & Rec: bowling, swimming, tubing and fireworks across the city for a $1 button. Signature hometown story; confirm the 2026 schedule with Parks & Rec.",
+      "src": "Claremont Parks & Recreation",
+      "url": "https://claremontnh.com/claremonts-first-night",
+      "verify": 1,
+      "pick": 1
     }
   ]
 }
