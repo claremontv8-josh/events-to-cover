@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-14",
-  "range": "Dec 14, 2026 – Jan 4, 2027",
+  "updated": "2026-12-17",
+  "range": "Dec 17, 2026 – Jan 7, 2027",
   "events": [
     {
       "id": "2026-11-20-gallery-of-gifts-library-arts-center",
-      "d": "2026-12-14",
+      "d": "2026-12-17",
       "t": "Gallery hours, through Dec 23",
       "title": "Gallery of Gifts Holiday Artisan Market",
       "town": "Newport",
@@ -19,7 +19,7 @@
     },
     {
       "id": "2026-12-04-hanover-gingerbread-festival",
-      "d": "2026-12-14",
+      "d": "2026-12-17",
       "t": "Through Dec 20, business hours",
       "title": "Hanover Gingerbread Festival",
       "town": "Hanover",
@@ -34,7 +34,7 @@
     },
     {
       "id": "2026-11-27-laca-christmas-show-and-sale",
-      "d": "2026-12-14",
+      "d": "2026-12-17",
       "t": "Daily, through Dec 24",
       "title": "LACA 54th Annual Christmas Show & Sale",
       "town": "West Lebanon",
@@ -49,7 +49,7 @@
     },
     {
       "id": "2026-12-12-family-place-gingerbread-festival",
-      "d": "2026-12-14",
+      "d": "2026-12-17",
       "t": "Daily from 9:00 AM, through Dec 20–21",
       "title": "Gingerbread Festival for Children & Families",
       "town": "Norwich VT",
@@ -143,17 +143,16 @@
     {
       "id": "2026-12-21-skate-with-santa-campion-rink",
       "d": "2026-12-21",
-      "t": "Afternoon (check times)",
+      "t": "12:00–1:30 PM",
       "title": "Skate with Santa",
       "town": "West Lebanon",
       "mi": 18,
       "venue": "James W. Campion III Ice Skating Rink",
       "free": 1,
       "cat": "Kids & family",
-      "angle": "Santa on skates with local families; lively rink b-roll and kid reactions. Listed free (skate rentals available); confirm date and times with the rink.",
+      "angle": "Free public skate with Santa at Campion Rink (GreaterUpperValley Editors Picks, Dec 21–27); lively rink b-roll and kid reactions.",
       "src": "GreaterUpperValley.com / UVBA calendar",
-      "url": "https://www.greateruppervalley.com/calendar",
-      "verify": 1,
+      "url": "https://www.greateruppervalley.com/2026/12/16/594550/editors-picks-see-whats-happening-this-week-in-the-upper-valley-december-21st-27-",
       "pick": 1
     },
     {
